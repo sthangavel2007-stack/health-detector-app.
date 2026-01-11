@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Health Detector App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <h2>Basic Health Detector</h2>
+
+    <label>Age</label>
+    <input type="number" id="age">
+
+    <label>Height (cm)</label>
+    <input type="number" id="height">
+
+    <label>Weight (kg)</label>
+    <input type="number" id="weight">
+
+    <label>Heart Rate (bpm)</label>
+    <input type="number" id="heart">
+
+    <label>Body Temperature (°C)</label>
+    <input type="number" step="0.1" id="temp">
+
+    <button onclick="checkHealth()">Check Health</button>
+
+    <div id="result"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
